@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snake (Canvas)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <main class="game-wrap" aria-label="Snake game">
+      <div class="score-panel" aria-live="polite">
+        <div class="score-label">Score</div>
+        <div id="score" class="score">0</div>
+      </div>
+
+      <div class="canvas-shell">
+        <canvas id="gameCanvas" aria-label="Snake game canvas" tabindex="0"></canvas>
+
+        <div id="overlay" class="overlay" aria-live="polite">
+          <div class="overlay-card">
+            <h2 id="overlayTitle">Game Over - Press R to Restart</h2>
+            <p id="overlayMsg">Press <kbd>R</kbd> to try again</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        Use <strong>Arrow Keys</strong> to move. Press <kbd>R</kbd> to restart.
+      </div>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
